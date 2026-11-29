@@ -1,0 +1,11 @@
+cls,alpha,mean_IoU_before,mean_IoU_after,holdout
+car,1,0.7230071,0.75017273,True
+car,10,0.7230071,0.75454724,True
+car,100,0.7230071,0.7683934,True
+car,1000,0.7230071,0.7693232,True
+car,10000,0.7230071,0.74068683,True
+pedestrian,1,0.7035085,0.7144852,True
+pedestrian,10,0.7035085,0.7142555,True
+pedestrian,100,0.7035085,0.7166233,True
+pedestrian,1000,0.7035085,0.7180462,True
+pedestrian,10000,0.7035085,0.7122101,True

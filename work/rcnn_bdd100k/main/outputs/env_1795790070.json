@@ -1,0 +1,11 @@
+{
+ "python": "3.9.9",
+ "platform": "Windows-10-10.0.26300-SP0",
+ "cpu_count": 12,
+ "opencv": "5.1.0",
+ "numpy": "1.24.3",
+ "torch": "2.7.0+cu128",
+ "torchvision": "0.22.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+ "sklearn": "1.6.1"
+}

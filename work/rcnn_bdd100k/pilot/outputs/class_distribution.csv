@@ -1,0 +1,4 @@
+split,car,pedestrian,n_images
+test,195,64,20
+train,559,126,60
+val,146,44,20

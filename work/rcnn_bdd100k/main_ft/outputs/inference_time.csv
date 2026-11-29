@@ -1,0 +1,2 @@
+selective_search,cnn_features,svm_reg_nms,total,FPS,n_images_timed,device,n_proposals
+0.8982348680496216,0.24747314453125,0.0215256929397583,1.1672337055206299,0.8567264595516136,10,NVIDIA GeForce RTX 3050 Laptop GPU,500

@@ -1,0 +1,21 @@
+# ===== Dataset & Label (JANGAN di-push) =====
+bdd100k_images_10k/
+input/
+
+# ===== Cache Fitur, Proposal & Bobot Berat (JANGAN di-push) =====
+work/**/cache/
+work/**/models/*.pth
+
+# ===== File Sementara =====
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.env
+
+# ===== Windows =====
+Thumbs.db
+desktop.ini
